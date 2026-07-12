@@ -1,0 +1,2 @@
+# Supplementary-Process-Data-for-submission-of-RAS
+This repository contains selected numerical process data supporting the study on PNN-based augmented control barrier functions for online multi-arm collision avoidance. It includes solver benchmarks, control and tracking trajectories, safety-function values, residuals, and computation-time records. For missing data, contact jindong001@e.ntu.edu.sg.
